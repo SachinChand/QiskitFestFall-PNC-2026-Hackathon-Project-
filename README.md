@@ -87,7 +87,7 @@ VS Code also lists ready-made run configurations (`Run and Debug` panel) for eve
 
 ## 5. Running the project
 
-### Simulation (no IBM account needed)
+### Simulation
 
 ```bash
 python scripts/01_run_ideal_vqe.py
