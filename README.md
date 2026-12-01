@@ -64,28 +64,7 @@ tfim-vqe/
 └── .vscode/                    
 ```
 
-## 4. Installation (VS Code)
-
-Requires Python 3.10 or newer.
-
-1. Open the folder in VS Code (`File → Open Folder…`).
-2. Open a terminal (`Terminal → New Terminal`) and create an environment:
-   ```bash
-   python -m venv .venv
-   pip install -r requirements.txt
-   ```
-   Activate the environment before `pip install`: `.venv\Scripts\Activate.ps1` (Windows PowerShell), `.venv\Scripts\activate.bat` (Windows cmd) or `source .venv/bin/activate` (macOS / Linux).
-3. Select the interpreter: `Ctrl+Shift+P → Python: Select Interpreter →` choose `.venv`.
-4. Check the install:
-   ```bash
-   python -m pytest -q tests
-   ```
-   You should see `5 passed`.
-5. Optional: `pip install -e .` so the package is importable from anywhere. Not required, because the scripts add `src/` to the path themselves.
-
-VS Code also lists ready-made run configurations (`Run and Debug` panel) for every script.
-
-## 5. Running the project
+## 4. Running the project
 
 ### Simulation
 
@@ -99,7 +78,7 @@ The first script runs the exact reference and the ideal VQE (about 2 minutes). T
 
 Useful options for step 2: `--quick`, `--shots 4096`, `--repeats 10`, `--zne-method linear|richardson|exp`, `--noise-scale 2.0`, `--noise-source fake_backend`.
 
-### Real IBM hardware
+## 5. Real IBM hardware
 
 1. Create an IBM Quantum account at <https://quantum.cloud.ibm.com>, copy your **API key** and your **instance CRN** from the dashboard.
 2. Save them once (the token is stored by Qiskit in `~/.qiskit/`, outside this repository, and typed hidden):
