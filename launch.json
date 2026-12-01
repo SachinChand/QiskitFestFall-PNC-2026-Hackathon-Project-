@@ -1,0 +1,10 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "1 - Ideal VQE", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/scripts/01_run_ideal_vqe.py", "console": "integratedTerminal"},
+    {"name": "2 - Noisy simulation", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/scripts/02_run_noisy_simulation.py", "args": ["--noise-scan"], "console": "integratedTerminal"},
+    {"name": "3 - Hardware (dry run)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/scripts/03_run_hardware.py", "args": ["--dry-run"], "console": "integratedTerminal"},
+    {"name": "3 - Hardware (submit only)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/scripts/03_run_hardware.py", "args": ["--submit-only"], "console": "integratedTerminal"},
+    {"name": "4 - Plots", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/scripts/04_make_plots.py", "console": "integratedTerminal"}
+  ]
+}

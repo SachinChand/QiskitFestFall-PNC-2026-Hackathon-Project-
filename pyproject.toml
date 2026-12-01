@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tfim-vqe"
+version = "1.0.0"
+description = "Noise-resilient VQE for a quantum phase transition (transverse-field Ising model) with Qiskit"
+requires-python = ">=3.10"
+dependencies = ["qiskit>=2.1", "qiskit-aer>=0.17", "qiskit-ibm-runtime>=0.40", "numpy", "scipy", "pandas", "matplotlib", "pylatexenc"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

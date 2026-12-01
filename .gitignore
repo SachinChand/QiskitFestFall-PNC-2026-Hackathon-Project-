@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+.env
+
+.pytest_cache/
+qiskit-ibm.json
+*token*

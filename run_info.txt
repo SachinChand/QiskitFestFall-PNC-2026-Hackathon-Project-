@@ -1,0 +1,7 @@
+shots=8192
+repeats=5
+noise_source=custom
+noise_scale=1.0
+zne_method=exp
+seed=1234
+ansatz_reps=2

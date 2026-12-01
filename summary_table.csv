@@ -1,0 +1,6 @@
+setting,h_cross_from_Cend,h_cross_from_X,mean_abs_err_Cend,mean_abs_err_X,mean_abs_err_E
+exact,0.6,0.4,,,
+raw,0.6,0.4,0.044,0.0309,0.3252
+rem,0.6,0.4,0.0225,0.0208,0.1549
+zne,0.6,0.4,0.0266,0.0118,0.1757
+rem+zne,0.6,0.4,0.0067,0.0018,0.0125
